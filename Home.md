@@ -1,4 +1,4 @@
-#Welcome to the multiplayer-game wiki!
+# Welcome to the multiplayer-game wiki!
 
 ## How to run
 
