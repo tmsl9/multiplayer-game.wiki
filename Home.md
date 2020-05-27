@@ -10,4 +10,6 @@ Project is created with:
 * Node.js
 * Phaser 3
 
-The game is developed in Portuguese.
+Language of the code: English
+
+Language of the game: Portuguese
