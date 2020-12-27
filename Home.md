@@ -6,7 +6,7 @@ To run the game simply run the file server.js with Node.js, the game will be run
 
 ## Languages Used
 Project is created with:
-* JavaSript
+* JavaScript
 * Node.js
 * Phaser 3
 
